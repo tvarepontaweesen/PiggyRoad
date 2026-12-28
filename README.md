@@ -1,20 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# PiggyRoad — Browser-Based Arcade Game
 
-# Run and deploy your AI Studio app
+An interactive browser-based arcade game (*PigCrossARoad*) built with **TypeScript**, **HTML**, and **CSS**, focusing on responsive UI rendering, smooth gameplay mechanics, and instant accessibility without local installation.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/c0bcbcb8-045d-452b-8c5f-0ac097742493
+## 🎯 Project Objectives & Impact
 
-## Run Locally
+* Deliver a fun, accessible arcade gaming experience playable directly in any modern web browser.
+* Ensure smooth gameplay loops and responsive UI rendering across different screen sizes.
+* Practice clean, modular frontend architecture using modern build tools and version control.
 
-**Prerequisites:**  Node.js
+---
 
+## 🛠️ Key Features & System Components
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+* **Interactive Gameplay:** Core game mechanics and collision/movement logic written in **TypeScript** for type safety and maintainability.
+* **Frontend Architecture:** Structured and bundled with **Vite** and TypeScript configuration for fast development and optimized production builds.
+* **Responsive UI:** Styled with **HTML** and **CSS** for clean rendering and seamless browser-based play.
+* **Live Deployment:** Built and deployed via **Google AI Studio** for instant access via web link.
+
+---
+
+## 🧰 Tools & Technologies
+
+* **Languages:** TypeScript, HTML, CSS
+* **Build Tools:** Vite
+* **Deployment & Hosting:** Google AI Studio
+* **Version Control:** Git, GitHub
+
+---
+
+## 🚀 Live Demo
+
+* Play the game here: **[PiggyRoad — Live Demo](https://piggy-road.ai.studio/)**
+
+---
+
+## 📂 Repository Contents
+
+* `src/` — Core game logic, TypeScript modules, and UI components
+* `index.html` — Main entry point for the web application
+* `vite.config.ts` / `tsconfig.json` — Vite bundler and TypeScript configuration files
