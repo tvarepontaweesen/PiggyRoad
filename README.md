@@ -4,7 +4,7 @@ An interactive browser-based arcade game (*PigCrossARoad*) built with **TypeScri
 
 ---
 
-## 🎯 Project Objectives & Impact
+##  Project Objectives
 
 * Deliver a fun, accessible arcade gaming experience playable directly in any modern web browser.
 * Ensure smooth gameplay loops and responsive UI rendering across different screen sizes.
@@ -12,7 +12,7 @@ An interactive browser-based arcade game (*PigCrossARoad*) built with **TypeScri
 
 ---
 
-## 🛠️ Key Features & System Components
+##  Key Features & System Components
 
 * **Interactive Gameplay:** Core game mechanics and collision/movement logic written in **TypeScript** for type safety and maintainability.
 * **Frontend Architecture:** Structured and bundled with **Vite** and TypeScript configuration for fast development and optimized production builds.
@@ -21,7 +21,7 @@ An interactive browser-based arcade game (*PigCrossARoad*) built with **TypeScri
 
 ---
 
-## 🧰 Tools & Technologies
+##  Tools 
 
 * **Languages:** TypeScript, HTML, CSS
 * **Build Tools:** Vite
