@@ -30,13 +30,13 @@ An interactive browser-based arcade game (*PigCrossARoad*) built with **TypeScri
 
 ---
 
-## 🚀 Live Demo
+##  Live Demo
 
 * Play the game here: **[PiggyRoad — Live Demo](https://piggy-road.ai.studio/)**
 
 ---
 
-## 📂 Repository Contents
+##  Repository Contents
 
 * `src/` — Core game logic, TypeScript modules, and UI components
 * `index.html` — Main entry point for the web application
